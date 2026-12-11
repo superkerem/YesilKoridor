@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+  </defs>
+  <rect width="1200" height="660" fill="#ffffff"/>
+  <text x="600" y="38" text-anchor="middle" font-size="24" font-weight="bold" fill="#1b1b1b">Yeşil Koridor – Sistem Mimarisi</text>
+
+  <!-- 112 -->
+  <rect x="40" y="80" width="250" height="110" rx="10" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+  <text x="165" y="112" text-anchor="middle" font-size="17" font-weight="bold">112 Araç Takip Sistemi</text>
+  <text x="165" y="138" text-anchor="middle" font-size="14">Mevcut ambulans GPS verisi</text>
+  <text x="165" y="160" text-anchor="middle" font-size="14">konum · rota · hedef hastane</text>
+  <text x="165" y="180" text-anchor="middle" font-size="12" fill="#666">araca yeni cihaz yok</text>
+
+  <!-- Turkcell network -->
+  <rect x="380" y="80" width="440" height="110" rx="10" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="600" y="112" text-anchor="middle" font-size="17" font-weight="bold">Turkcell 5G ağ dilimi / LTE yedek</text>
+  <text x="600" y="138" text-anchor="middle" font-size="14">Özel APN / VPN · MQTT (TLS + cihaz sertifikası)</text>
+  <text x="600" y="160" text-anchor="middle" font-size="14">IoT SIM · internete kapalı haberleşme</text>
+
+  <!-- Control center -->
+  <rect x="910" y="80" width="250" height="110" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text x="1035" y="112" text-anchor="middle" font-size="17" font-weight="bold">Ulaşım Kontrol Merkezi</text>
+  <text x="1035" y="138" text-anchor="middle" font-size="14">Canlı panel · elle kapatma</text>
+  <text x="1035" y="160" text-anchor="middle" font-size="14">Emisyon ve acil müdahale raporu</text>
+
+  <line x1="290" y1="135" x2="378" y2="135" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <text x="334" y="126" text-anchor="middle" font-size="12">API</text>
+  <line x1="820" y1="125" x2="908" y2="125" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="908" y1="148" x2="822" y2="148" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- Intersection module -->
+  <rect x="40" y="250" width="700" height="290" rx="12" fill="#f1f8e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="390" y="280" text-anchor="middle" font-size="18" font-weight="bold">Kavşak IoT Modülü (her kavşakta, uçta işlem)</text>
+
+  <rect x="60" y="300" width="170" height="70" rx="8" fill="#fff" stroke="#888"/>
+  <text x="145" y="330" text-anchor="middle" font-size="14" font-weight="bold">IP65 mikrofon</text>
+  <text x="145" y="352" text-anchor="middle" font-size="12">siren tetiği</text>
+  <rect x="60" y="390" width="170" height="70" rx="8" fill="#fff" stroke="#888" stroke-dasharray="5,4"/>
+  <text x="145" y="420" text-anchor="middle" font-size="14" font-weight="bold">Mevcut kamera</text>
+  <text x="145" y="442" text-anchor="middle" font-size="12">sayım · GPS'siz yerde yedek</text>
+
+  <rect x="290" y="300" width="250" height="220" rx="8" fill="#fff" stroke="#2e7d32"/>
+  <text x="415" y="326" text-anchor="middle" font-size="15" font-weight="bold">Uç birim (Jetson / NPU)</text>
+  <text x="305" y="356" font-size="13">1. Siren sınıflandırıcı (CNN)</text>
+  <text x="305" y="382" font-size="13">2. GPS harita eşleştirme:</text>
+  <text x="320" y="400" font-size="13">yaklaşılan kol + varış süresi</text>
+  <text x="305" y="426" font-size="13">3. Ses + GPS doğrulama</text>
+  <text x="305" y="452" font-size="13">4. Uyarlanmış Max-Pressure</text>
+  <text x="305" y="478" font-size="13">5. Dalga koordinasyonu</text>
+  <text x="305" y="504" font-size="12" fill="#666">YZ yalnızca algılar, ışığı sürmez</text>
+
+  <rect x="580" y="300" width="140" height="100" rx="8" fill="#fff" stroke="#888"/>
+  <text x="650" y="330" text-anchor="middle" font-size="14" font-weight="bold">Kontrolcü</text>
+  <text x="650" y="350" text-anchor="middle" font-size="14" font-weight="bold">arayüzü</text>
+  <text x="650" y="374" text-anchor="middle" font-size="12">öncelik talebi</text>
+  <text x="650" y="392" text-anchor="middle" font-size="11" fill="#666">güvenlik süreleri sabit</text>
+  <rect x="580" y="420" width="140" height="70" rx="8" fill="#fff" stroke="#888"/>
+  <text x="650" y="450" text-anchor="middle" font-size="14" font-weight="bold">Sinyal</text>
+  <text x="650" y="470" text-anchor="middle" font-size="14" font-weight="bold">kontrolcüsü</text>
+
+  <line x1="230" y1="335" x2="288" y2="355" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="230" y1="425" x2="288" y2="420" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="540" y1="350" x2="578" y2="350" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="650" y1="400" x2="650" y2="418" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="680" y1="248" x2="680" y2="194" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="715" y1="192" x2="715" y2="246" stroke="#444" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- downstream -->
+  <text x="960" y="270" text-anchor="middle" font-size="17" font-weight="bold">Rotadaki sonraki kavşaklar</text>
+  <rect x="800" y="290" width="110" height="60" rx="8" fill="#f1f8e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="855" y="325" text-anchor="middle" font-size="14">Kavşak 2</text>
+  <rect x="930" y="290" width="110" height="60" rx="8" fill="#f1f8e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="985" y="325" text-anchor="middle" font-size="14">Kavşak 3</text>
+  <rect x="1060" y="290" width="110" height="60" rx="8" fill="#e8f5e9" stroke="#c62828" stroke-width="2"/>
+  <text x="1115" y="318" text-anchor="middle" font-size="13">Hastane</text>
+  <text x="1115" y="336" text-anchor="middle" font-size="13">(Etlik ŞH)</text>
+  <line x1="910" y1="320" x2="928" y2="320" stroke="#2e7d32" stroke-width="3" marker-end="url(#g)"/>
+  <line x1="1040" y1="320" x2="1058" y2="320" stroke="#2e7d32" stroke-width="3" marker-end="url(#g)"/>
+  <line x1="740" y1="380" x2="798" y2="335" stroke="#2e7d32" stroke-width="3" marker-end="url(#g)"/>
+  <text x="985" y="380" text-anchor="middle" font-size="13">Koridor mesajı: kavşak · kol · varış süresi</text>
+  <text x="985" y="400" text-anchor="middle" font-size="13">→ zaman kaymasıyla önceden kuyruk boşaltma</text>
+
+  <!-- digital twin -->
+  <rect x="800" y="440" width="360" height="100" rx="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="2"/>
+  <text x="980" y="470" text-anchor="middle" font-size="17" font-weight="bold">Etlik Dijital İkizi (SUMO + TraCI)</text>
+  <text x="980" y="496" text-anchor="middle" font-size="14">Senaryo testleri · KPI ölçümü</text>
+  <text x="980" y="518" text-anchor="middle" font-size="14">Kavşak verisiyle kalibrasyon</text>
+  <line x1="740" y1="490" x2="798" y2="490" stroke="#5e35b1" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#a)"/>
+
+  <text x="600" y="600" text-anchor="middle" font-size="14" fill="#333">Akış: siren duyulur → 112 GPS ile yaklaşan ambulans doğrulanır → kontrolcüye öncelik → rotadaki kavşaklara gerçek varış süresi</text>
+  <text x="600" y="624" text-anchor="middle" font-size="13" fill="#666">Takip edilen ambulans yoksa koridor açılmaz (hoparlörle kandırılamaz) · Arızada kavşak güvenli sabit plana döner</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4OGEzYzYxZS0xNThjLTRiMDYtYTg3NC1mNzk1MjJmNWFiMTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaBulA5o5gfw7QbLSoDVUMLUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNGJlOWNmMi1kMmNlLTQzNTktODRiMC01OWM3ZDdkNTIyYWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoHqG9YHXB2iqrhRR7PtsYaQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggku2tIstAmWqHvUfkqTI8B2BFoq96iQlOC5+mrtJQ3LukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEuyyQsECIpbWJpN9fyrBGUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJCwLGA8LDSrc8YqO5iJ8T5lsdoFN4Iia2XbB2Xtv81bZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR5UZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg4YTNjNjFlLTE1OGMtNGIwNi1hODc0LWY3OTUyMmY1YWIxNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMxZjMyNDNiLWVlNGUtNDk0Zi04NGIzLWY3ZDM3ODBjOGYxZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCS7a0iy0CZaoe9R+SpMjwHYEWir3qJCU4Ln6au0lDcu6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggtXz5zybX1LKYx1r53FSxT+d5w1TanvjnMBCxpKata9OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+4Kih/TKYV8tZ/5S3yTtDeT9X7LhQqbNA4xPRj+kMCN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCc9xVvnHRdqMXxHU/+JzYP24bLskW5lQ9ffccxGI0q8lOYYD82lGz0txeVF1p/4gBQuTKVuuLfXX6pve6fcIYU=</c2pa:manifest></metadata></svg>
