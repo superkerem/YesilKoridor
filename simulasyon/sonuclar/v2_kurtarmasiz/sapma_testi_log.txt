@@ -1,0 +1,25 @@
+=== ROTADAN SAPMA TESTI (seed 1, yogunluk 1) ===
+[121s] ambulans_1: rota bildirildi, 5 isik
+[156s] ambulans_1: joinedS_13281509816_cluster_12 on-temizleme basladi (ETA 7 s, gereken 8 s)
+[161s] ambulans_1: SAPMA TESTI - arac yeni hedefe yonlendirildi (214766378#3); sistem bunu bilmiyor
+[172s] ambulans_1: bilinen rotanin disinda (482889119#1)
+[177s] ambulans_1: 5 s rota disi -> on-temizleme IPTAL
+[177s] joinedS_13281509816_cluster_12: koridor kapandi, normal programa donuldu
+[{"id": "ambulans_1", "tip": "ambulans", "tur": "hastane_gelis", "zaman": 120, "sure": 157.0, "bekleme": 1.0, "teleport": false, "isikli": 8, "rota_m": 2821, "onceden_isik": 1, "zaman_asimi": 0, "iptal": true, "eta_hata_ort": null, "on_sure_ort": null}]
+
+=== ZAMAN ASIMI (arac duruyor) TESTI (seed 1, yogunluk 1) ===
+[121s] ambulans_1: rota bildirildi, 5 isik
+[156s] ambulans_1: joinedS_13281509816_cluster_12 on-temizleme basladi (ETA 7 s, gereken 8 s)
+[161s] ambulans_1: ZAMAN ASIMI TESTI - arac 120 s durduruldu (ariza/olay)
+[187s] ambulans_1: joinedS_13281509816_cluster_12 ZAMAN ASIMI -> normal programa donuyor
+[281s] ambulans_1: arac yeniden hareket ediyor
+[287s] joinedS_13281509816_cluster_12: koridor kapandi, normal programa donuldu
+[361s] ambulans_1: joinedS_13281509831_1328150983 on-temizleme basladi (ETA 11 s, gereken 12 s)
+[387s] joinedS_13281509831_1328150983: koridor kapandi, normal programa donuldu
+[388s] ambulans_1: joinedS_9646592350_cluster_132 on-temizleme basladi (ETA 7 s, gereken 8 s)
+[399s] joinedS_9646592350_cluster_132: koridor kapandi, normal programa donuldu
+[408s] ambulans_1: joinedS_14453430096_1445343009 on-temizleme basladi (ETA 7 s, gereken 8 s)
+[421s] joinedS_14453430096_1445343009: koridor kapandi, normal programa donuldu
+[449s] ambulans_1: joinedS_14453430210_684073243_ on-temizleme basladi (ETA 7 s, gereken 8 s)
+[458s] joinedS_14453430210_684073243_: koridor kapandi, normal programa donuldu
+[{"id": "ambulans_1", "tip": "ambulans", "tur": "hastane_gelis", "zaman": 120, "sure": 340.0, "bekleme": 129.0, "teleport": false, "isikli": 8, "rota_m": 2821, "onceden_isik": 5, "zaman_asimi": 1, "iptal": false, "eta_hata_ort": 6.4, "on_sure_ort": 14.8}]

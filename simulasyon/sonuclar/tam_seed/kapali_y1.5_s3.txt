@@ -1,0 +1,23 @@
+﻿***Starting server on port 54350 ***
+Loading net-file from 'osm.net.xml.gz' ... done (357ms).
+Loading additional-files from 'output.add.xml' ... done (34ms).
+Loading additional-files from 'isik_duzeltme.add.xml' ... done (3ms).
+Loading route-files incrementally from 'osm.passenger.trips.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Simulation ended at time: 3984.00.
+Reason: TraCI requested termination.
+DijkstraRouter answered 1 queries and explored 349.00 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.00ms on average).
+DijkstraRouter answered 2889 queries and explored 747.32 edges on average.
+DijkstraRouter spent 1.64s answering queries (0.57ms on average).
+Agdaki trafik isigi sayisi: 13
+[120s] Ambulans eklendi (hastaneye GELIS). Rota 25 yol, 4 isikli yaklasim iceriyor.
+
+--- Rapor: tripinfo_normal_y1.5_s3.xml ---
+Tamamlanan yolculuk     : 2881
+Ort. yolculuk suresi    : 211.1 s
+Ort. bekleme suresi     : 39.4 s
+Ort. zaman kaybi        : 89.7 s
+AMBULANS yolculuk       : 167.0 s (bekleme 67.0 s, kayip 106.8 s)
+Isinlanan (teleport) arac : 0 (sikisma 0, kilit 0, yanlis serit 0)

@@ -1,0 +1,74 @@
+[
+  {
+    "tip": "itfaiye",
+    "osm": "way/423649197",
+    "ad": "Ankara BB İtfaiye Dairesi Başkanlığı (merkez)",
+    "enlem": 39.9536937,
+    "boylam": 32.8370687,
+    "kenar": "-225637561#0",
+    "yol_adi": "",
+    "uzaklik_m": 227,
+    "ag_icinde": true,
+    "kullan": true
+  },
+  {
+    "tip": "itfaiye",
+    "osm": "way/420891433",
+    "ad": "Ankara BB İtfaiye Altınpark İstasyonu",
+    "enlem": 39.9655626,
+    "boylam": 32.8748023,
+    "kenar": "54166888#1",
+    "yol_adi": "Tokat Sokak",
+    "uzaklik_m": 2343,
+    "ag_icinde": false,
+    "kullan": false
+  },
+  {
+    "tip": "polis",
+    "osm": "way/227701921",
+    "ad": "Etlik Karakolu",
+    "enlem": 39.978234,
+    "boylam": 32.8368001,
+    "kenar": "53411536#3",
+    "yol_adi": "Sarayköy Sokak",
+    "uzaklik_m": 338,
+    "ag_icinde": true,
+    "kullan": true
+  },
+  {
+    "tip": "polis",
+    "osm": "node/12775698442",
+    "ad": "Yenimahalle İlçe Emniyet Müdürlüğü",
+    "enlem": 39.9628585,
+    "boylam": 32.8071047,
+    "kenar": "1073625687",
+    "yol_adi": "İvedik Caddesi",
+    "uzaklik_m": 113,
+    "ag_icinde": true,
+    "kullan": true
+  },
+  {
+    "tip": "polis",
+    "osm": "way/1212820815",
+    "ad": "Şentepe Polis Merkezi Amirliği",
+    "enlem": 39.9826747,
+    "boylam": 32.8034436,
+    "kenar": "-226063788#2",
+    "yol_adi": "Nişantaşı Caddesi",
+    "uzaklik_m": 1167,
+    "ag_icinde": false,
+    "kullan": false
+  },
+  {
+    "tip": "ambulans",
+    "osm": "way/1384311668",
+    "ad": "112 Acil Sağlık Hizmetleri İstasyonu",
+    "enlem": 39.9769675,
+    "boylam": 32.8570681,
+    "kenar": "54166907#0",
+    "yol_adi": "Yavrukurt Sokak",
+    "uzaklik_m": 714,
+    "ag_icinde": false,
+    "kullan": false
+  }
+]

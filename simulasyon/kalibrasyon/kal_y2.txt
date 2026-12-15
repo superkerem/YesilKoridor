@@ -1,0 +1,22 @@
+5 deney x 2 kosu yapilacak (yogunluk 2.0). Biraz surebilir...
+
+Hastane: 1080138032
+ No |   Yon |  Giris | Isik |  Kapali |    Acik |  Kazanc | Bekleme kapali->acik
+----------------------------------------------------------------------------------
+  ...simulasyon saati 300 s, ag'da 225 arac                                                                                  1 | gelis |   120s |    6 |    189s |    175s |     14s |       15s -> 1s
+  ...simulasyon saati 300 s, ag'da 213 arac  ...simulasyon saati 600 s, ag'da 237 arac  ...simulasyon saati 300 s, ag'da 213 arac                                                                                  2 | cikis |   270s |   12 |    436s |    229s |    207s |      206s -> 7s
+  ...simulasyon saati 300 s, ag'da 220 arac  ...simulasyon saati 600 s, ag'da 245 arac  ...simulasyon saati 300 s, ag'da 220 arac  ...simulasyon saati 600 s, ag'da 244 arac                                                                                  3 | gelis |   420s |    6 |    310s |    238s |     72s |      103s -> 37s
+  ...simulasyon saati 300 s, ag'da 221 arac  ...simulasyon saati 600 s, ag'da 235 arac  ...simulasyon saati 900 s, ag'da 250 arac  ...simulasyon saati 300 s, ag'da 221 arac  ...simulasyon saati 600 s, ag'da 235 arac                                                                                  4 | cikis |   570s |    7 |    597s |    144s |    453s |      461s -> 23s
+  ...simulasyon saati 300 s, ag'da 217 arac  ...simulasyon saati 600 s, ag'da 260 arac  ...simulasyon saati 900 s, ag'da 342 arac  ...simulasyon saati 1200 s, ag'da 278 arac  ...simulasyon saati 300 s, ag'da 217 arac  ...simulasyon saati 600 s, ag'da 260 arac  ...simulasyon saati 900 s, ag'da 346 arac  ...simulasyon saati 1200 s, ag'da 335 arac                                                                                  5 | gelis |   720s |    9 |    585s |    759s |   -174s |      412s -> 594s
+
+Sonuclar kalibrasyon\kal_y2.csv dosyasina kaydedildi (5 gecerli, 0 atlanan).
+----------------------------------------------------------------------------------
+
+ORTALAMA (5 deney)
+  Ambulans yolculuk, koridor kapali : 423.4 s
+  Ambulans yolculuk, koridor acik   : 309.0 s
+  Kazanc                            : 114.4 s (%27.0 daha hizli)
+  Ambulans bekleme                  : 239.4 s -> 132.4 s
+  Medyan kazanc                     : 72.0 s   (asiri uc degerlerden etkilenmez)
+  Koridorun ise yaradigi deney      : 4 / 5
+  Medyan sure kapali -> acik        : 436.0 s -> 229.0 s

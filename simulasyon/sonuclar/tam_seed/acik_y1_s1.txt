@@ -1,0 +1,33 @@
+﻿***Starting server on port 54340 ***
+Loading net-file from 'osm.net.xml.gz' ... done (351ms).
+Loading additional-files from 'output.add.xml' ... done (28ms).
+Loading additional-files from 'isik_duzeltme.add.xml' ... done (4ms).
+Loading route-files incrementally from 'osm.passenger.trips.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Simulation ended at time: 3926.00.
+Reason: TraCI requested termination.
+DijkstraRouter answered 1 queries and explored 849.00 edges on average.
+DijkstraRouter spent 0.00s answering queries (2.00ms on average).
+DijkstraRouter answered 1921 queries and explored 746.10 edges on average.
+DijkstraRouter spent 1.78s answering queries (0.93ms on average).
+Agdaki trafik isigi sayisi: 13
+[120s] Ambulans eklendi (hastaneye GELIS). Rota 32 yol, 8 isikli yaklasim iceriyor.
+[159s] joinedS_13281509816_cluster_1243919824_13281509815_412341322_4757102665: koridor acildi
+[168s] joinedS_13281509816_cluster_1243919824_13281509815_412341322_4757102665: koridor kapandi, normal programa donuldu
+[230s] joinedS_13281509831_13281509832_13716614675_370756777_#1more: koridor acildi
+[241s] joinedS_13281509831_13281509832_13716614675_370756777_#1more: koridor kapandi, normal programa donuldu
+[242s] joinedS_9646592350_cluster_13287918345_13287918346_13287918347_13287918348_#5more: koridor acildi
+[251s] joinedS_9646592350_cluster_13287918345_13287918346_13287918347_13287918348_#5more: koridor kapandi, normal programa donuldu
+[263s] joinedS_14453430096_14453430097_14453430098_14453430205_#2more: koridor acildi
+[275s] joinedS_14453430096_14453430097_14453430098_14453430205_#2more: koridor kapandi, normal programa donuldu
+[304s] joinedS_14453430210_684073243_684073246_684073338_#3more: koridor acildi
+[312s] joinedS_14453430210_684073243_684073246_684073338_#3more: koridor kapandi, normal programa donuldu
+
+--- Rapor: tripinfo_koridor_y1_s1.xml ---
+Tamamlanan yolculuk     : 1920
+Ort. yolculuk suresi    : 199.8 s
+Ort. bekleme suresi     : 33.1 s
+Ort. zaman kaybi        : 78.4 s
+AMBULANS yolculuk       : 195.0 s (bekleme 0.0 s, kayip 39.2 s)
+Isinlanan (teleport) arac : 0 (sikisma 0, kilit 0, yanlis serit 0)

@@ -1,0 +1,31 @@
+﻿***Starting server on port 56789 ***
+Loading net-file from 'osm.net.xml.gz' ... done (290ms).
+Loading additional-files from 'output.add.xml' ... done (25ms).
+Loading additional-files from 'isik_duzeltme.add.xml' ... done (3ms).
+Loading route-files incrementally from 'osm.passenger.trips.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Simulation ended at time: 3971.00.
+Reason: TraCI requested termination.
+DijkstraRouter answered 1 queries and explored 847.00 edges on average.
+DijkstraRouter spent 0.00s answering queries (1.00ms on average).
+DijkstraRouter answered 1920 queries and explored 746.10 edges on average.
+DijkstraRouter spent 1.80s answering queries (0.94ms on average).
+Agdaki trafik isigi sayisi: 13
+[120s] Ambulans eklendi (hastaneye GELIS). Rota 27 yol, 6 isikli yaklasim iceriyor.
+[185s] joinedS_13281509831_13281509832_13716614675_370756777_#1more: koridor acildi
+[197s] joinedS_13281509831_13281509832_13716614675_370756777_#1more: koridor kapandi, normal programa donuldu
+[198s] joinedS_9646592350_cluster_13287918345_13287918346_13287918347_13287918348_#5more: koridor acildi
+[208s] joinedS_9646592350_cluster_13287918345_13287918346_13287918347_13287918348_#5more: koridor kapandi, normal programa donuldu
+[222s] joinedS_14453430096_14453430097_14453430098_14453430205_#2more: koridor acildi
+[234s] joinedS_14453430096_14453430097_14453430098_14453430205_#2more: koridor kapandi, normal programa donuldu
+[264s] joinedS_14453430210_684073243_684073246_684073338_#3more: koridor acildi
+[274s] joinedS_14453430210_684073243_684073246_684073338_#3more: koridor kapandi, normal programa donuldu
+
+--- Rapor: tripinfo_koridor_y1.xml ---
+Tamamlanan yolculuk     : 1920
+Ort. yolculuk suresi    : 198.0 s
+Ort. bekleme suresi     : 31.6 s
+Ort. zaman kaybi        : 76.5 s
+AMBULANS yolculuk       : 157.0 s (bekleme 0.0 s, kayip 35.7 s)
+Isinlanan (teleport) arac : 0 (sikisma 0, kilit 0, yanlis serit 0)

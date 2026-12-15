@@ -1,0 +1,243 @@
+﻿{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-09T20:25:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 12775698442,
+  "lat": 39.9628585,
+  "lon": 32.8071047,
+  "tags": {
+    "addr:city": "Ankara",
+    "addr:district": "Yenimahalle",
+    "addr:neighbourhood": "Gayret Mahallesi",
+    "addr:street": "Ä°vedik Caddesi",
+    "amenity": "police",
+    "name": "Yenimahalle Ä°lÃ§e Emniyet MÃ¼dÃ¼rlÃ¼ÄÃ¼"
+  }
+},
+{
+  "type": "node",
+  "id": 13094600803,
+  "lat": 39.9412661,
+  "lon": 32.8646573,
+  "tags": {
+    "amenity": "fire_station",
+    "check_date": "2025-08-24",
+    "name": "Hisar Itfaiye"
+  }
+},
+{
+  "type": "way",
+  "id": 227701921,
+  "center": {
+    "lat": 39.9782340,
+    "lon": 32.8368001
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Etlik Karakolu",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 230244636,
+  "center": {
+    "lat": 39.9514171,
+    "lon": 32.7803020
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "ÃamlÄ±ca Polis NoktasÄ±"
+  }
+},
+{
+  "type": "way",
+  "id": 271451528,
+  "center": {
+    "lat": 39.9609878,
+    "lon": 32.8702004
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "AydÄ±nlÄ±kevler Polis Karakolu"
+  }
+},
+{
+  "type": "way",
+  "id": 414068304,
+  "center": {
+    "lat": 39.9757027,
+    "lon": 32.8653651
+  },
+  "tags": {
+    "addr:city": "KeÃ§iÃ¶ren/Ankara",
+    "addr:street": "Ganimet Sokak",
+    "amenity": "police",
+    "building": "yes",
+    "name": "100.yÄ±l Polis Merkezi AmirliÄi"
+  }
+},
+{
+  "type": "way",
+  "id": 420891433,
+  "center": {
+    "lat": 39.9655626,
+    "lon": 32.8748023
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Ankara BÃ¼yÃ¼kÅehir Belediyesi Ä°tfaiye Daire BaÅkanlÄ±ÄÄ± AltÄ±npark Ä°stasyonu",
+    "source": "mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 423649197,
+  "center": {
+    "lat": 39.9536937,
+    "lon": 32.8370687
+  },
+  "tags": {
+    "addr:neighbourhood": "ZÃ¼beyde HanÄ±m Mahallesi",
+    "amenity": "fire_station",
+    "building": "no",
+    "contact:phone": "+903123414160",
+    "landuse": "commercial",
+    "name": "T.C. Ankara BÃ¼yÃ¼kÅehir Belediyesi Ä°tfaiye Dairesi BaÅkanlÄ±ÄÄ±",
+    "operator": "T.C. Ankara BÃ¼yÃ¼kÅehir Belediyesi",
+    "source": "mapbox",
+    "website": "https://itfaiye.ankara.bel.tr/"
+  }
+},
+{
+  "type": "way",
+  "id": 423649201,
+  "center": {
+    "lat": 39.9542143,
+    "lon": 32.8365585
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "yes",
+    "source": "mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 435199732,
+  "center": {
+    "lat": 39.9534489,
+    "lon": 32.8628660
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Ankara Ãocuk Åube Md."
+  }
+},
+{
+  "type": "way",
+  "id": 453121945,
+  "center": {
+    "lat": 39.9657560,
+    "lon": 32.8054451
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Yenimahalle Polis Karakolu"
+  }
+},
+{
+  "type": "way",
+  "id": 456352414,
+  "center": {
+    "lat": 39.9718260,
+    "lon": 32.7874063
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "KarÅÄ±yaka Polis Karakolu"
+  }
+},
+{
+  "type": "way",
+  "id": 473917295,
+  "center": {
+    "lat": 39.9482172,
+    "lon": 32.8311394
+  },
+  "tags": {
+    "amenity": "police",
+    "check_date": "2024-01-30",
+    "name": "Ankara Ä°l Emniyet MÃ¼dÃ¼rlÃ¼ÄÃ¼",
+    "source": "mapbox"
+  }
+},
+{
+  "type": "way",
+  "id": 895210582,
+  "center": {
+    "lat": 39.9565863,
+    "lon": 32.8364489
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Ankara Siber SuÃ§larla MÃ¼cadele Åube MÃ¼dÃ¼rlÃ¼ÄÃ¼"
+  }
+},
+{
+  "type": "way",
+  "id": 1073884133,
+  "center": {
+    "lat": 39.9500958,
+    "lon": 32.8383429
+  },
+  "tags": {
+    "amenity": "police",
+    "name": "Ãevik Kuvvet Åube MÃ¼dÃ¼rlÃ¼ÄÃ¼"
+  }
+},
+{
+  "type": "way",
+  "id": 1212820815,
+  "center": {
+    "lat": 39.9826747,
+    "lon": 32.8034436
+  },
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Åentepe Polis Merkezi AmirliÄi"
+  }
+},
+{
+  "type": "way",
+  "id": 1384311668,
+  "center": {
+    "lat": 39.9769675,
+    "lon": 32.8570681
+  },
+  "tags": {
+    "building": "yes",
+    "emergency": "ambulance_station",
+    "name": "112 Acil SaÄlÄ±k Hizmetleri Ä°stasyonu",
+    "operator": "SaÄlÄ±k BakanlÄ±ÄÄ±"
+  }
+}
+
+  ]
+}
+

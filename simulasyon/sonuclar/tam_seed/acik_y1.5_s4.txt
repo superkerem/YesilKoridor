@@ -1,0 +1,33 @@
+﻿***Starting server on port 53462 ***
+Loading net-file from 'osm.net.xml.gz' ... done (312ms).
+Loading additional-files from 'output.add.xml' ... done (26ms).
+Loading additional-files from 'isik_duzeltme.add.xml' ... done (3ms).
+Loading route-files incrementally from 'osm.passenger.trips.xml'
+Loading done.
+Simulation version 1.29.0 started with time: 0.00.
+Simulation ended at time: 4156.00.
+Reason: TraCI requested termination.
+DijkstraRouter answered 2 queries and explored 262.50 edges on average.
+DijkstraRouter spent 0.00s answering queries (0.50ms on average).
+DijkstraRouter answered 2886 queries and explored 746.98 edges on average.
+DijkstraRouter spent 1.56s answering queries (0.54ms on average).
+Agdaki trafik isigi sayisi: 13
+[120s] Ambulans eklendi (hastaneye GELIS). Rota 28 yol, 9 isikli yaklasim iceriyor.
+[134s] GS_cluster_10231826117_10231826152_9025383566_9048853160: koridor acildi
+[142s] GS_cluster_10231826117_10231826152_9025383566_9048853160: koridor kapandi, normal programa donuldu
+[155s] joinedS_9646592388_cluster_12169991925_369639759_9518963103_9646592386: koridor acildi
+[169s] joinedS_9646592388_cluster_12169991925_369639759_9518963103_9646592386: koridor kapandi, normal programa donuldu
+[211s] joinedS_680044629_680044706_680044709_8376709916: koridor acildi
+[221s] joinedS_680044629_680044706_680044709_8376709916: koridor kapandi, normal programa donuldu
+[233s] joinedS_2610272751_2610273265_2610273267_8387978871: koridor acildi
+[248s] joinedS_2610272751_2610273265_2610273267_8387978871: koridor kapandi, normal programa donuldu
+[256s] joinedS_14453430210_684073243_684073246_684073338_#3more: koridor acildi
+[271s] joinedS_14453430210_684073243_684073246_684073338_#3more: koridor kapandi, normal programa donuldu
+
+--- Rapor: tripinfo_koridor_y1.5_s4.xml ---
+Tamamlanan yolculuk     : 2881
+Ort. yolculuk suresi    : 231.9 s
+Ort. bekleme suresi     : 57.7 s
+Ort. zaman kaybi        : 109.5 s
+AMBULANS yolculuk       : 156.0 s (bekleme 0.0 s, kayip 52.4 s)
+Isinlanan (teleport) arac : 10 (sikisma 6, kilit 3, yanlis serit 1)

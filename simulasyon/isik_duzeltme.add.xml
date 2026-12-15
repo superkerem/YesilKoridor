@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+  <tlLogic id="joinedS_14453430096_14453430097_14453430098_14453430205_#2more" type="actuated" programID="duzeltilmis" offset="0">
+    <phase duration="9" state="GGGGGGrrG" minDur="13" maxDur="50" />
+    <phase duration="6" state="yyyGyyrrG" />
+    <phase duration="9" state="rrrGrrGGG" minDur="13" maxDur="50" />
+    <phase duration="6" state="rrrGrryyG" />
+  </tlLogic>
+  <tlLogic id="joinedS_14453430210_684073243_684073246_684073338_#3more" type="actuated" programID="duzeltilmis" offset="0">
+    <phase duration="9" state="GGGGrrGGGrrGGrrrr" minDur="13" maxDur="50" />
+    <phase duration="6" state="GGyyrrGGGrrGGrrrr" />
+    <phase duration="9" state="GGrrGGGGGrrGGrrrr" minDur="13" maxDur="50" />
+    <phase duration="6" state="yyrryyyyyrrGyrrrr" />
+    <phase duration="9" state="rrrrrrrrrGGGrGGrr" minDur="5" maxDur="50" />
+    <phase duration="6" state="rrrrrrrrrGGGryyrr" />
+    <phase duration="9" state="rrrrrrrrrGGGrrrGG" minDur="13" maxDur="50" />
+    <phase duration="6" state="rrrrrrrrryyGrrryy" />
+  </tlLogic>
+</additional>

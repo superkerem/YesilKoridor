@@ -1,0 +1,1244 @@
+{
+  "senaryolar": {
+    "amb_normal": {
+      "ad": "Ambulans, normal (y=1)",
+      "gecerli": 30,
+      "atlanan": 0,
+      "atlanan_nedenler": [],
+      "sure_yok_medyan": 196.0,
+      "sure_yok_ort": 198.4,
+      "bekleme_yok_ort": 60.5,
+      "bekleme_yok_medyan": 39.0,
+      "sure_yerel_medyan": 127.0,
+      "sure_yerel_ort": 126.7,
+      "bekleme_yerel_ort": 3.7,
+      "bekleme_yerel_medyan": 1.0,
+      "sure_onceden_medyan": 117.0,
+      "sure_onceden_ort": 117.8,
+      "bekleme_onceden_ort": 2.1,
+      "bekleme_onceden_medyan": 1.0,
+      "kazanc_yerel_medyan_s": 46.0,
+      "kazanc_yerel_medyan_yuzde": 31.0,
+      "kazanc_yerel_ort_s": 71.7,
+      "kazanc_yerel_min_maks": [
+        4.0,
+        252.0
+      ],
+      "ise_yaradi_yerel": 30,
+      "kazanc_onceden_medyan_s": 53.5,
+      "kazanc_onceden_medyan_yuzde": 33.1,
+      "kazanc_onceden_ort_s": 80.5,
+      "kazanc_onceden_min_maks": [
+        4.0,
+        297.0
+      ],
+      "ise_yaradi_onceden": 30,
+      "ek_kazanc_medyan_s": 7.0,
+      "ek_kazanc_ort_s": 8.9,
+      "ek_kazanc_medyan_yuzde": 4.7,
+      "ek_kazanc_min_maks": [
+        -5.0,
+        45.0
+      ],
+      "onceden_daha_iyi": 25,
+      "esit": 4,
+      "onceden_daha_kotu": 1,
+      "onceden_isik_ort": 3.4,
+      "zaman_asimi_toplam": 1,
+      "eta_hatasi_ort_s": 8.1,
+      "on_temizleme_suresi_ort_s": 17.7
+    },
+    "amb_yogun": {
+      "ad": "Ambulans, yoğun (y=1,5)",
+      "gecerli": 30,
+      "atlanan": 0,
+      "atlanan_nedenler": [],
+      "sure_yok_medyan": 194.5,
+      "sure_yok_ort": 230.4,
+      "bekleme_yok_ort": 85.8,
+      "bekleme_yok_medyan": 71.5,
+      "sure_yerel_medyan": 130.5,
+      "sure_yerel_ort": 140.1,
+      "bekleme_yerel_ort": 10.9,
+      "bekleme_yerel_medyan": 1.0,
+      "sure_onceden_medyan": 117.5,
+      "sure_onceden_ort": 126.8,
+      "bekleme_onceden_ort": 5.0,
+      "bekleme_onceden_medyan": 1.0,
+      "kazanc_yerel_medyan_s": 66.0,
+      "kazanc_yerel_medyan_yuzde": 35.3,
+      "kazanc_yerel_ort_s": 90.3,
+      "kazanc_yerel_min_maks": [
+        7.0,
+        295.0
+      ],
+      "ise_yaradi_yerel": 30,
+      "kazanc_onceden_medyan_s": 77.0,
+      "kazanc_onceden_medyan_yuzde": 42.1,
+      "kazanc_onceden_ort_s": 103.6,
+      "kazanc_onceden_min_maks": [
+        18.0,
+        301.0
+      ],
+      "ise_yaradi_onceden": 30,
+      "ek_kazanc_medyan_s": 6.0,
+      "ek_kazanc_ort_s": 13.3,
+      "ek_kazanc_medyan_yuzde": 4.8,
+      "ek_kazanc_min_maks": [
+        -5.0,
+        111.0
+      ],
+      "onceden_daha_iyi": 24,
+      "esit": 4,
+      "onceden_daha_kotu": 2,
+      "onceden_isik_ort": 3.4,
+      "zaman_asimi_toplam": 6,
+      "eta_hatasi_ort_s": 9.9,
+      "on_temizleme_suresi_ort_s": 20.9
+    },
+    "karma_normal": {
+      "ad": "Tüm acil araçlar, normal",
+      "gecerli": 45,
+      "atlanan": 0,
+      "atlanan_nedenler": [],
+      "sure_yok_medyan": 221.0,
+      "sure_yok_ort": 220.3,
+      "bekleme_yok_ort": 42.3,
+      "bekleme_yok_medyan": 33.0,
+      "sure_yerel_medyan": 172.0,
+      "sure_yerel_ort": 169.8,
+      "bekleme_yerel_ort": 3.4,
+      "bekleme_yerel_medyan": 1.0,
+      "sure_onceden_medyan": 158.0,
+      "sure_onceden_ort": 163.7,
+      "bekleme_onceden_ort": 2.8,
+      "bekleme_onceden_medyan": 1.0,
+      "kazanc_yerel_medyan_s": 41.0,
+      "kazanc_yerel_medyan_yuzde": 18.7,
+      "kazanc_yerel_ort_s": 50.5,
+      "kazanc_yerel_min_maks": [
+        -7.0,
+        297.0
+      ],
+      "ise_yaradi_yerel": 39,
+      "kazanc_onceden_medyan_s": 39.0,
+      "kazanc_onceden_medyan_yuzde": 22.2,
+      "kazanc_onceden_ort_s": 56.6,
+      "kazanc_onceden_min_maks": [
+        -6.0,
+        322.0
+      ],
+      "ise_yaradi_onceden": 38,
+      "ek_kazanc_medyan_s": 1.0,
+      "ek_kazanc_ort_s": 6.1,
+      "ek_kazanc_medyan_yuzde": 1.0,
+      "ek_kazanc_min_maks": [
+        -10.0,
+        26.0
+      ],
+      "onceden_daha_iyi": 31,
+      "esit": 10,
+      "onceden_daha_kotu": 4,
+      "onceden_isik_ort": 3.0,
+      "zaman_asimi_toplam": 4,
+      "eta_hatasi_ort_s": 10.1,
+      "on_temizleme_suresi_ort_s": 20.5
+    },
+    "karma_yogun": {
+      "ad": "Tüm acil araçlar, yoğun",
+      "gecerli": 45,
+      "atlanan": 0,
+      "atlanan_nedenler": [],
+      "sure_yok_medyan": 241.0,
+      "sure_yok_ort": 257.6,
+      "bekleme_yok_ort": 70.7,
+      "bekleme_yok_medyan": 41.0,
+      "sure_yerel_medyan": 188.0,
+      "sure_yerel_ort": 183.3,
+      "bekleme_yerel_ort": 8.4,
+      "bekleme_yerel_medyan": 2.0,
+      "sure_onceden_medyan": 172.0,
+      "sure_onceden_ort": 171.3,
+      "bekleme_onceden_ort": 4.3,
+      "bekleme_onceden_medyan": 1.0,
+      "kazanc_yerel_medyan_s": 52.0,
+      "kazanc_yerel_medyan_yuzde": 21.5,
+      "kazanc_yerel_ort_s": 74.4,
+      "kazanc_yerel_min_maks": [
+        -15.0,
+        630.0
+      ],
+      "ise_yaradi_yerel": 40,
+      "kazanc_onceden_medyan_s": 58.0,
+      "kazanc_onceden_medyan_yuzde": 27.5,
+      "kazanc_onceden_ort_s": 86.4,
+      "kazanc_onceden_min_maks": [
+        -1.0,
+        649.0
+      ],
+      "ise_yaradi_onceden": 43,
+      "ek_kazanc_medyan_s": 6.0,
+      "ek_kazanc_ort_s": 12.0,
+      "ek_kazanc_medyan_yuzde": 4.4,
+      "ek_kazanc_min_maks": [
+        -35.0,
+        111.0
+      ],
+      "onceden_daha_iyi": 37,
+      "esit": 5,
+      "onceden_daha_kotu": 3,
+      "onceden_isik_ort": 3.0,
+      "zaman_asimi_toplam": 13,
+      "eta_hatasi_ort_s": 11.3,
+      "on_temizleme_suresi_ort_s": 23.4
+    }
+  },
+  "tipler": {
+    "karma_normal": {
+      "ambulans": {
+        "n": 15,
+        "sure_yok_medyan": 202.0,
+        "sure_yerel_medyan": 144.0,
+        "sure_onceden_medyan": 128.0,
+        "kazanc_yerel_medyan_s": 49.0,
+        "kazanc_yerel_medyan_yuzde": 29.1,
+        "kazanc_onceden_medyan_s": 57.0,
+        "kazanc_onceden_medyan_yuzde": 32.5,
+        "ek_kazanc_medyan_s": 5.0,
+        "bekleme_yok_ort": 67.4,
+        "bekleme_yerel_ort": 5.2,
+        "bekleme_onceden_ort": 2.9
+      },
+      "itfaiye": {
+        "n": 15,
+        "sure_yok_medyan": 255.0,
+        "sure_yerel_medyan": 211.0,
+        "sure_onceden_medyan": 211.0,
+        "kazanc_yerel_medyan_s": 21.0,
+        "kazanc_yerel_medyan_yuzde": 9.7,
+        "kazanc_onceden_medyan_s": 30.0,
+        "kazanc_onceden_medyan_yuzde": 13.5,
+        "ek_kazanc_medyan_s": 1.0,
+        "bekleme_yok_ort": 27.1,
+        "bekleme_yerel_ort": 2.5,
+        "bekleme_onceden_ort": 3.1,
+        "istasyonlar": {
+          "Ankara BB İtfaiye Dairesi Başkanlığı (merkez)": 15
+        }
+      },
+      "polis": {
+        "n": 15,
+        "sure_yok_medyan": 202.0,
+        "sure_yerel_medyan": 172.0,
+        "sure_onceden_medyan": 158.0,
+        "kazanc_yerel_medyan_s": 33.0,
+        "kazanc_yerel_medyan_yuzde": 18.1,
+        "kazanc_onceden_medyan_s": 39.0,
+        "kazanc_onceden_medyan_yuzde": 20.3,
+        "ek_kazanc_medyan_s": 1.0,
+        "bekleme_yok_ort": 32.3,
+        "bekleme_yerel_ort": 2.3,
+        "bekleme_onceden_ort": 2.4,
+        "istasyonlar": {
+          "Etlik Karakolu": 8,
+          "Yenimahalle İlçe Emniyet Müdürlüğü": 7
+        }
+      }
+    },
+    "karma_yogun": {
+      "ambulans": {
+        "n": 15,
+        "sure_yok_medyan": 243.0,
+        "sure_yerel_medyan": 158.0,
+        "sure_onceden_medyan": 144.0,
+        "kazanc_yerel_medyan_s": 80.0,
+        "kazanc_yerel_medyan_yuzde": 39.1,
+        "kazanc_onceden_medyan_s": 101.0,
+        "kazanc_onceden_medyan_yuzde": 43.0,
+        "ek_kazanc_medyan_s": 11.0,
+        "bekleme_yok_ort": 94.3,
+        "bekleme_yerel_ort": 15.1,
+        "bekleme_onceden_ort": 4.3
+      },
+      "itfaiye": {
+        "n": 15,
+        "sure_yok_medyan": 268.0,
+        "sure_yerel_medyan": 219.0,
+        "sure_onceden_medyan": 212.0,
+        "kazanc_yerel_medyan_s": 21.0,
+        "kazanc_yerel_medyan_yuzde": 10.1,
+        "kazanc_onceden_medyan_s": 29.0,
+        "kazanc_onceden_medyan_yuzde": 10.2,
+        "ek_kazanc_medyan_s": 5.0,
+        "bekleme_yok_ort": 30.8,
+        "bekleme_yerel_ort": 7.8,
+        "bekleme_onceden_ort": 7.3,
+        "istasyonlar": {
+          "Ankara BB İtfaiye Dairesi Başkanlığı (merkez)": 15
+        }
+      },
+      "polis": {
+        "n": 15,
+        "sure_yok_medyan": 225.0,
+        "sure_yerel_medyan": 174.0,
+        "sure_onceden_medyan": 168.0,
+        "kazanc_yerel_medyan_s": 56.0,
+        "kazanc_yerel_medyan_yuzde": 22.5,
+        "kazanc_onceden_medyan_s": 64.0,
+        "kazanc_onceden_medyan_yuzde": 28.4,
+        "ek_kazanc_medyan_s": 6.0,
+        "bekleme_yok_ort": 86.9,
+        "bekleme_yerel_ort": 2.1,
+        "bekleme_onceden_ort": 1.3,
+        "istasyonlar": {
+          "Etlik Karakolu": 8,
+          "Yenimahalle İlçe Emniyet Müdürlüğü": 7
+        }
+      }
+    }
+  },
+  "tam_saat": {
+    "tek_y1": {
+      "seedler": [
+        {
+          "seed": 0,
+          "arac": 1919,
+          "sure_yok": 199.3,
+          "bekleme_yok": 32.4,
+          "kayip_yok": 77.0,
+          "pencere_yok": 193.1,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            172.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 198.9,
+          "bekleme_yerel": 31.8,
+          "kayip_yerel": 76.6,
+          "pencere_yerel": 196.8,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            158.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 201.5,
+          "bekleme_onceden": 34.3,
+          "kayip_onceden": 79.2,
+          "pencere_onceden": 198.3,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            158.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 1,
+          "arac": 1919,
+          "sure_yok": 199.4,
+          "bekleme_yok": 33.1,
+          "kayip_yok": 78.0,
+          "pencere_yok": 197.0,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            324.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 199.8,
+          "bekleme_yerel": 33.1,
+          "kayip_yerel": 78.4,
+          "pencere_yerel": 200.5,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            195.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 199.2,
+          "bekleme_onceden": 32.6,
+          "kayip_onceden": 77.9,
+          "pencere_onceden": 196.8,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            193.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 2,
+          "arac": 1919,
+          "sure_yok": 199.9,
+          "bekleme_yok": 32.7,
+          "kayip_yok": 77.5,
+          "pencere_yok": 202.6,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            241.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 203.9,
+          "bekleme_yerel": 36.2,
+          "kayip_yerel": 81.4,
+          "pencere_yerel": 196.9,
+          "teleport_yerel": 1,
+          "acil_sure_yerel": [
+            161.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 198.8,
+          "bekleme_onceden": 31.9,
+          "kayip_onceden": 76.6,
+          "pencere_onceden": 194.2,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            159.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 3,
+          "arac": 1919,
+          "sure_yok": 201.8,
+          "bekleme_yok": 35.0,
+          "kayip_yok": 80.3,
+          "pencere_yok": 197.8,
+          "teleport_yok": 3,
+          "acil_sure_yok": [
+            147.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 201.1,
+          "bekleme_yerel": 34.4,
+          "kayip_yerel": 79.8,
+          "pencere_yerel": 200.9,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            78.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 197.5,
+          "bekleme_onceden": 31.2,
+          "kayip_onceden": 76.2,
+          "pencere_onceden": 196.2,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            78.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 4,
+          "arac": 1919,
+          "sure_yok": 198.1,
+          "bekleme_yok": 32.0,
+          "kayip_yok": 76.7,
+          "pencere_yok": 191.2,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            245.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 199.6,
+          "bekleme_yerel": 32.9,
+          "kayip_yerel": 78.1,
+          "pencere_yerel": 190.9,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            128.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 200.4,
+          "bekleme_onceden": 33.9,
+          "kayip_onceden": 79.0,
+          "pencere_onceden": 194.5,
+          "teleport_onceden": 1,
+          "acil_sure_onceden": [
+            128.0
+          ],
+          "acil_teleport_onceden": 0
+        }
+      ],
+      "seed_sayisi": 5,
+      "sure_yok_ort": 199.7,
+      "bekleme_yok_ort": 33.0,
+      "kayip_yok_ort": 77.9,
+      "teleport_yok_toplam": 3,
+      "pencere_yok_ort": 196.3,
+      "acil_sure_yok_medyan": 241.0,
+      "acil_sayisi_yok": 5,
+      "sure_yerel_ort": 200.7,
+      "bekleme_yerel_ort": 33.7,
+      "kayip_yerel_ort": 78.9,
+      "teleport_yerel_toplam": 1,
+      "pencere_yerel_ort": 197.2,
+      "acil_sure_yerel_medyan": 158.0,
+      "acil_sayisi_yerel": 5,
+      "sure_onceden_ort": 199.5,
+      "bekleme_onceden_ort": 32.8,
+      "kayip_onceden_ort": 77.8,
+      "teleport_onceden_toplam": 1,
+      "pencere_onceden_ort": 196.0,
+      "acil_sure_onceden_medyan": 158.0,
+      "acil_sayisi_onceden": 5,
+      "fark_yerel_ort": 1.0,
+      "fark_yerel_yuzde": 0.5,
+      "fark_yerel_min_maks": [
+        -0.7,
+        4.0
+      ],
+      "fark_onceden_ort": -0.2,
+      "fark_onceden_yuzde": -0.1,
+      "fark_onceden_min_maks": [
+        -4.3,
+        2.3
+      ],
+      "fark_onceden_vs_yerel_ort": -1.2,
+      "fark_onceden_vs_yerel_min_maks": [
+        -5.1,
+        2.6
+      ]
+    },
+    "tek_y1.5": {
+      "seedler": [
+        {
+          "seed": 0,
+          "arac": 2880,
+          "sure_yok": 231.0,
+          "bekleme_yok": 55.7,
+          "kayip_yok": 108.3,
+          "pencere_yok": 200.2,
+          "teleport_yok": 6,
+          "acil_sure_yok": [
+            177.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 218.9,
+          "bekleme_yerel": 43.4,
+          "kayip_yerel": 96.3,
+          "pencere_yerel": 201.9,
+          "teleport_yerel": 2,
+          "acil_sure_yerel": [
+            158.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 232.9,
+          "bekleme_onceden": 57.4,
+          "kayip_onceden": 109.8,
+          "pencere_onceden": 204.9,
+          "teleport_onceden": 3,
+          "acil_sure_onceden": [
+            150.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 1,
+          "arac": 2880,
+          "sure_yok": 234.1,
+          "bekleme_yok": 58.2,
+          "kayip_yok": 111.7,
+          "pencere_yok": 203.4,
+          "teleport_yok": 8,
+          "acil_sure_yok": [
+            274.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 260.9,
+          "bekleme_yerel": 81.8,
+          "kayip_yerel": 137.2,
+          "pencere_yerel": 204.0,
+          "teleport_yerel": 17,
+          "acil_sure_yerel": [
+            200.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 214.3,
+          "bekleme_onceden": 41.4,
+          "kayip_onceden": 92.5,
+          "pencere_onceden": 219.1,
+          "teleport_onceden": 3,
+          "acil_sure_onceden": [
+            199.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 2,
+          "arac": 2880,
+          "sure_yok": 224.8,
+          "bekleme_yok": 49.1,
+          "kayip_yok": 102.0,
+          "pencere_yok": 200.2,
+          "teleport_yok": 3,
+          "acil_sure_yok": [
+            184.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 218.9,
+          "bekleme_yerel": 45.7,
+          "kayip_yerel": 96.6,
+          "pencere_yerel": 207.6,
+          "teleport_yerel": 4,
+          "acil_sure_yerel": [
+            170.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 214.0,
+          "bekleme_onceden": 41.3,
+          "kayip_onceden": 91.8,
+          "pencere_onceden": 200.2,
+          "teleport_onceden": 1,
+          "acil_sure_onceden": [
+            157.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 3,
+          "arac": 2880,
+          "sure_yok": 211.1,
+          "bekleme_yok": 39.4,
+          "kayip_yok": 89.7,
+          "pencere_yok": 208.1,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            167.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 218.7,
+          "bekleme_yerel": 44.2,
+          "kayip_yerel": 96.5,
+          "pencere_yerel": 205.3,
+          "teleport_yerel": 4,
+          "acil_sure_yerel": [
+            77.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 221.8,
+          "bekleme_onceden": 48.6,
+          "kayip_onceden": 100.0,
+          "pencere_onceden": 207.2,
+          "teleport_onceden": 2,
+          "acil_sure_onceden": [
+            77.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 4,
+          "arac": 2880,
+          "sure_yok": 219.9,
+          "bekleme_yok": 47.4,
+          "kayip_yok": 98.2,
+          "pencere_yok": 210.8,
+          "teleport_yok": 8,
+          "acil_sure_yok": [
+            260.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 231.9,
+          "bekleme_yerel": 57.7,
+          "kayip_yerel": 109.5,
+          "pencere_yerel": 197.2,
+          "teleport_yerel": 10,
+          "acil_sure_yerel": [
+            156.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 212.2,
+          "bekleme_onceden": 40.3,
+          "kayip_onceden": 90.6,
+          "pencere_onceden": 200.2,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            126.0
+          ],
+          "acil_teleport_onceden": 0
+        }
+      ],
+      "seed_sayisi": 5,
+      "sure_yok_ort": 224.2,
+      "bekleme_yok_ort": 50.0,
+      "kayip_yok_ort": 102.0,
+      "teleport_yok_toplam": 25,
+      "pencere_yok_ort": 204.5,
+      "acil_sure_yok_medyan": 184.0,
+      "acil_sayisi_yok": 5,
+      "sure_yerel_ort": 229.9,
+      "bekleme_yerel_ort": 54.6,
+      "kayip_yerel_ort": 107.2,
+      "teleport_yerel_toplam": 37,
+      "pencere_yerel_ort": 203.2,
+      "acil_sure_yerel_medyan": 158.0,
+      "acil_sayisi_yerel": 5,
+      "sure_onceden_ort": 219.0,
+      "bekleme_onceden_ort": 45.8,
+      "kayip_onceden_ort": 96.9,
+      "teleport_onceden_toplam": 9,
+      "pencere_onceden_ort": 206.3,
+      "acil_sure_onceden_medyan": 150.0,
+      "acil_sayisi_onceden": 5,
+      "fark_yerel_ort": 5.7,
+      "fark_yerel_yuzde": 2.5,
+      "fark_yerel_min_maks": [
+        -12.1,
+        26.8
+      ],
+      "fark_onceden_ort": -5.1,
+      "fark_onceden_yuzde": -2.3,
+      "fark_onceden_min_maks": [
+        -19.8,
+        10.7
+      ],
+      "fark_onceden_vs_yerel_ort": -10.8,
+      "fark_onceden_vs_yerel_min_maks": [
+        -46.6,
+        14.0
+      ]
+    },
+    "coklu_y1": {
+      "seedler": [
+        {
+          "seed": 0,
+          "arac": 1919,
+          "sure_yok": 199.9,
+          "bekleme_yok": 33.0,
+          "kayip_yok": 78.1,
+          "pencere_yok": 197.5,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            188.0,
+            289.0,
+            181.0,
+            120.0,
+            288.0,
+            224.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 198.7,
+          "bekleme_yerel": 32.0,
+          "kayip_yerel": 76.8,
+          "pencere_yerel": 194.7,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            157.0,
+            257.0,
+            165.0,
+            67.0,
+            207.0,
+            228.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 197.3,
+          "bekleme_onceden": 30.7,
+          "kayip_onceden": 75.5,
+          "pencere_onceden": 191.6,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            143.0,
+            229.0,
+            142.0,
+            66.0,
+            207.0,
+            233.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 1,
+          "arac": 1919,
+          "sure_yok": 199.7,
+          "bekleme_yok": 32.9,
+          "kayip_yok": 78.0,
+          "pencere_yok": 196.4,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            154.0,
+            294.0,
+            162.0,
+            284.0,
+            352.0,
+            248.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 197.1,
+          "bekleme_yerel": 30.9,
+          "kayip_yerel": 75.5,
+          "pencere_yerel": 191.4,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            144.0,
+            214.0,
+            173.0,
+            159.0,
+            236.0,
+            188.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 198.0,
+          "bekleme_onceden": 31.9,
+          "kayip_onceden": 76.6,
+          "pencere_onceden": 189.8,
+          "teleport_onceden": 1,
+          "acil_sure_onceden": [
+            119.0,
+            214.0,
+            160.0,
+            138.0,
+            243.0,
+            191.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 2,
+          "arac": 1919,
+          "sure_yok": 198.9,
+          "bekleme_yok": 31.8,
+          "kayip_yok": 76.5,
+          "pencere_yok": 193.5,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            142.0,
+            278.0,
+            216.0,
+            151.0,
+            256.0,
+            66.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 198.0,
+          "bekleme_yerel": 30.9,
+          "kayip_yerel": 75.4,
+          "pencere_yerel": 192.9,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            80.0,
+            273.0,
+            192.0,
+            138.0,
+            227.0,
+            79.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 201.0,
+          "bekleme_onceden": 33.0,
+          "kayip_onceden": 78.4,
+          "pencere_onceden": 192.6,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            70.0,
+            249.0,
+            193.0,
+            138.0,
+            237.0,
+            65.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 3,
+          "arac": 1919,
+          "sure_yok": 198.5,
+          "bekleme_yok": 32.5,
+          "kayip_yok": 77.2,
+          "pencere_yok": 194.6,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            137.0,
+            288.0,
+            95.0,
+            194.0,
+            240.0,
+            483.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 198.4,
+          "bekleme_yerel": 32.3,
+          "kayip_yerel": 77.3,
+          "pencere_yerel": 195.9,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            87.0,
+            253.0,
+            96.0,
+            137.0,
+            217.0,
+            298.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 197.9,
+          "bekleme_onceden": 31.8,
+          "kayip_onceden": 76.7,
+          "pencere_onceden": 193.3,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            89.0,
+            273.0,
+            94.0,
+            130.0,
+            215.0,
+            258.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 4,
+          "arac": 1919,
+          "sure_yok": 200.5,
+          "bekleme_yok": 33.8,
+          "kayip_yok": 78.9,
+          "pencere_yok": 190.4,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            174.0,
+            283.0,
+            335.0,
+            295.0,
+            314.0,
+            107.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 198.4,
+          "bekleme_yerel": 32.2,
+          "kayip_yerel": 76.9,
+          "pencere_yerel": 193.5,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            155.0,
+            209.0,
+            230.0,
+            157.0,
+            249.0,
+            108.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 199.4,
+          "bekleme_onceden": 32.8,
+          "kayip_onceden": 77.7,
+          "pencere_onceden": 194.9,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            142.0,
+            194.0,
+            257.0,
+            137.0,
+            238.0,
+            103.0
+          ],
+          "acil_teleport_onceden": 0
+        }
+      ],
+      "seed_sayisi": 5,
+      "sure_yok_ort": 199.5,
+      "bekleme_yok_ort": 32.8,
+      "kayip_yok_ort": 77.7,
+      "teleport_yok_toplam": 0,
+      "pencere_yok_ort": 194.5,
+      "acil_sure_yok_medyan": 232.0,
+      "acil_sayisi_yok": 30,
+      "sure_yerel_ort": 198.1,
+      "bekleme_yerel_ort": 31.7,
+      "kayip_yerel_ort": 76.4,
+      "teleport_yerel_toplam": 0,
+      "pencere_yerel_ort": 193.7,
+      "acil_sure_yerel_medyan": 180.5,
+      "acil_sayisi_yerel": 30,
+      "sure_onceden_ort": 198.7,
+      "bekleme_onceden_ort": 32.0,
+      "kayip_onceden_ort": 77.0,
+      "teleport_onceden_toplam": 1,
+      "pencere_onceden_ort": 192.4,
+      "acil_sure_onceden_medyan": 175.5,
+      "acil_sayisi_onceden": 30,
+      "fark_yerel_ort": -1.4,
+      "fark_yerel_yuzde": -0.7,
+      "fark_yerel_min_maks": [
+        -2.6,
+        -0.1
+      ],
+      "fark_onceden_ort": -0.8,
+      "fark_onceden_yuzde": -0.4,
+      "fark_onceden_min_maks": [
+        -2.6,
+        2.1
+      ],
+      "fark_onceden_vs_yerel_ort": 0.6,
+      "fark_onceden_vs_yerel_min_maks": [
+        -1.4,
+        3.0
+      ]
+    },
+    "coklu_y1.5": {
+      "seedler": [
+        {
+          "seed": 0,
+          "arac": 2882,
+          "sure_yok": 219.1,
+          "bekleme_yok": 44.5,
+          "kayip_yok": 96.3,
+          "pencere_yok": 203.7,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            186.0,
+            299.0,
+            253.0,
+            164.0,
+            298.0,
+            251.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 222.6,
+          "bekleme_yerel": 48.7,
+          "kayip_yerel": 99.6,
+          "pencere_yerel": 208.3,
+          "teleport_yerel": 12,
+          "acil_sure_yerel": [
+            158.0,
+            257.0,
+            181.0,
+            69.0,
+            223.0,
+            219.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 214.8,
+          "bekleme_onceden": 41.9,
+          "kayip_onceden": 92.5,
+          "pencere_onceden": 210.5,
+          "teleport_onceden": 1,
+          "acil_sure_onceden": [
+            146.0,
+            257.0,
+            161.0,
+            67.0,
+            236.0,
+            224.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 1,
+          "arac": 2882,
+          "sure_yok": 224.9,
+          "bekleme_yok": 50.3,
+          "kayip_yok": 102.6,
+          "pencere_yok": 202.1,
+          "teleport_yok": 1,
+          "acil_sure_yok": [
+            187.0,
+            265.0,
+            213.0,
+            386.0,
+            333.0,
+            286.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 242.7,
+          "bekleme_yerel": 66.2,
+          "kayip_yerel": 119.3,
+          "pencere_yerel": 215.1,
+          "teleport_yerel": 11,
+          "acil_sure_yerel": [
+            125.0,
+            222.0,
+            165.0,
+            163.0,
+            244.0,
+            232.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 229.8,
+          "bekleme_onceden": 53.7,
+          "kayip_onceden": 106.7,
+          "pencere_onceden": 212.5,
+          "teleport_onceden": 3,
+          "acil_sure_onceden": [
+            151.0,
+            241.0,
+            167.0,
+            132.0,
+            238.0,
+            192.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 2,
+          "arac": 2882,
+          "sure_yok": 215.6,
+          "bekleme_yok": 41.9,
+          "kayip_yok": 92.6,
+          "pencere_yok": 205.2,
+          "teleport_yok": 0,
+          "acil_sure_yok": [
+            114.0,
+            410.0,
+            293.0,
+            161.0,
+            302.0,
+            67.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 246.5,
+          "bekleme_yerel": 68.8,
+          "kayip_yerel": 122.1,
+          "pencere_yerel": 207.5,
+          "teleport_yerel": 9,
+          "acil_sure_yerel": [
+            102.0,
+            274.0,
+            208.0,
+            244.0,
+            227.0,
+            65.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 214.6,
+          "bekleme_onceden": 41.1,
+          "kayip_onceden": 91.8,
+          "pencere_onceden": 207.1,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            76.0,
+            246.0,
+            192.0,
+            145.0,
+            220.0,
+            65.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 3,
+          "arac": 2882,
+          "sure_yok": 218.3,
+          "bekleme_yok": 43.8,
+          "kayip_yok": 95.8,
+          "pencere_yok": 206.0,
+          "teleport_yok": 1,
+          "acil_sure_yok": [
+            181.0,
+            290.0,
+            104.0,
+            253.0,
+            249.0,
+            519.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 216.2,
+          "bekleme_yerel": 43.3,
+          "kayip_yerel": 94.4,
+          "pencere_yerel": 209.4,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            109.0,
+            256.0,
+            98.0,
+            143.0,
+            221.0,
+            516.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 213.5,
+          "bekleme_onceden": 40.6,
+          "kayip_onceden": 91.5,
+          "pencere_onceden": 213.4,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            86.0,
+            254.0,
+            94.0,
+            132.0,
+            216.0,
+            251.0
+          ],
+          "acil_teleport_onceden": 0
+        },
+        {
+          "seed": 4,
+          "arac": 2882,
+          "sure_yok": 211.7,
+          "bekleme_yok": 39.4,
+          "kayip_yok": 90.0,
+          "pencere_yok": 206.5,
+          "teleport_yok": 1,
+          "acil_sure_yok": [
+            163.0,
+            324.0,
+            338.0,
+            237.0,
+            306.0,
+            110.0
+          ],
+          "acil_teleport_yok": 0,
+          "sure_yerel": 225.5,
+          "bekleme_yerel": 50.9,
+          "kayip_yerel": 103.2,
+          "pencere_yerel": 207.9,
+          "teleport_yerel": 0,
+          "acil_sure_yerel": [
+            142.0,
+            214.0,
+            274.0,
+            138.0,
+            250.0,
+            111.0
+          ],
+          "acil_teleport_yerel": 0,
+          "sure_onceden": 209.7,
+          "bekleme_onceden": 37.7,
+          "kayip_onceden": 87.9,
+          "pencere_onceden": 205.9,
+          "teleport_onceden": 0,
+          "acil_sure_onceden": [
+            128.0,
+            202.0,
+            263.0,
+            130.0,
+            252.0,
+            112.0
+          ],
+          "acil_teleport_onceden": 0
+        }
+      ],
+      "seed_sayisi": 5,
+      "sure_yok_ort": 217.9,
+      "bekleme_yok_ort": 44.0,
+      "kayip_yok_ort": 95.5,
+      "teleport_yok_toplam": 3,
+      "pencere_yok_ort": 204.7,
+      "acil_sure_yok_medyan": 253.0,
+      "acil_sayisi_yok": 30,
+      "sure_yerel_ort": 230.7,
+      "bekleme_yerel_ort": 55.6,
+      "kayip_yerel_ort": 107.7,
+      "teleport_yerel_toplam": 32,
+      "pencere_yerel_ort": 209.6,
+      "acil_sure_yerel_medyan": 211.0,
+      "acil_sayisi_yerel": 30,
+      "sure_onceden_ort": 216.5,
+      "bekleme_onceden_ort": 43.0,
+      "kayip_onceden_ort": 94.1,
+      "teleport_onceden_toplam": 4,
+      "pencere_onceden_ort": 209.9,
+      "acil_sure_onceden_medyan": 179.5,
+      "acil_sayisi_onceden": 30,
+      "fark_yerel_ort": 12.8,
+      "fark_yerel_yuzde": 5.9,
+      "fark_yerel_min_maks": [
+        -2.1,
+        30.9
+      ],
+      "fark_onceden_ort": -1.4,
+      "fark_onceden_yuzde": -0.7,
+      "fark_onceden_min_maks": [
+        -4.8,
+        4.9
+      ],
+      "fark_onceden_vs_yerel_ort": -14.2,
+      "fark_onceden_vs_yerel_min_maks": [
+        -31.9,
+        -2.7
+      ]
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+ "tek_yok_y1_s0": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 172.0,
+   "bekleme": 8.0,
+   "teleport": false,
+   "isikli": 6,
+   "rota_m": 2314,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yok_y1_s1": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 324.0,
+   "bekleme": 110.0,
+   "teleport": false,
+   "isikli": 8,
+   "rota_m": 2821,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yok_y1_s2": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 241.0,
+   "bekleme": 71.0,
+   "teleport": false,
+   "isikli": 6,
+   "rota_m": 1888,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yok_y1_s3": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 147.0,
+   "bekleme": 48.0,
+   "teleport": false,
+   "isikli": 4,
+   "rota_m": 1348,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_onceden_y1_s2": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 159.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 6,
+   "rota_m": 1888,
+   "onceden_isik": 4,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": 8.8,
+   "on_sure_ort": 21.5,
+   "kurtarma": 0
+  }
+ ],
+ "tek_onceden_y1_s0": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 158.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 6,
+   "rota_m": 2314,
+   "onceden_isik": 4,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": 8.0,
+   "on_sure_ort": 20.8,
+   "kurtarma": 0
+  }
+ ],
+ "tek_onceden_y1_s1": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 193.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 8,
+   "rota_m": 2821,
+   "onceden_isik": 5,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": 7.0,
+   "on_sure_ort": 18.4,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yok_y1_s4": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 245.0,
+   "bekleme": 86.0,
+   "teleport": false,
+   "isikli": 9,
+   "rota_m": 2399,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_onceden_y1_s3": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 78.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 4,
+   "rota_m": 1348,
+   "onceden_isik": 3,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": 6.0,
+   "on_sure_ort": 13.7,
+   "kurtarma": 0
+  }
+ ],
+ "tek_onceden_y1_s4": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 128.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 9,
+   "rota_m": 2399,
+   "onceden_isik": 5,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": 7.9,
+   "on_sure_ort": 17.8,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yerel_y1_s0": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 158.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 6,
+   "rota_m": 2314,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yerel_y1_s1": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 195.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 8,
+   "rota_m": 2821,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yerel_y1_s2": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 161.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 6,
+   "rota_m": 1888,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yerel_y1_s3": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 78.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 4,
+   "rota_m": 1348,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ],
+ "tek_yerel_y1_s4": [
+  {
+   "id": "ambulans_1",
+   "tip": "ambulans",
+   "tur": "hastane_gelis",
+   "zaman": 120,
+   "sure": 128.0,
+   "bekleme": 1.0,
+   "teleport": false,
+   "isikli": 9,
+   "rota_m": 2399,
+   "onceden_isik": 0,
+   "zaman_asimi": 0,
+   "iptal": false,
+   "eta_hata_ort": null,
+   "on_sure_ort": null,
+   "kurtarma": 0
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+<viewsettings>
+    <scheme name="sunum">
+        <opengl antialiase="1" dither="0"/>
+        <background backgroundColor="245,245,240" showGrid="0"/>
+        <edges laneEdgeMode="0" laneShowBorders="1" showLinkDecals="1" showRails="1" hideConnectors="0"
+               edgeName_show="0" streetName_show="0"/>
+        <vehicles vehicleMode="0" vehicleQuality="2" vehicle_minSize="1" vehicle_exaggeration="2.5" vehicle_constantSize="0"/>
+        <junctions junctionMode="0" drawLinkTLIndex="0" drawLinkJunctionIndex="0" junctionName_show="0"/>
+    </scheme>
+    <delay value="0"/>
+</viewsettings>

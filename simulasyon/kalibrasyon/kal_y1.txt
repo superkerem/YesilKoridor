@@ -1,0 +1,22 @@
+5 deney x 2 kosu yapilacak (yogunluk 1.0). Biraz surebilir...
+
+Hastane: 1080138032
+ No |   Yon |  Giris | Isik |  Kapali |    Acik |  Kazanc | Bekleme kapali->acik
+----------------------------------------------------------------------------------
+                                                                                  1 | gelis |   120s |    6 |    172s |    158s |     14s |        8s -> 1s
+  ...simulasyon saati 300 s, ag'da 101 arac  ...simulasyon saati 600 s, ag'da 98 arac  ...simulasyon saati 300 s, ag'da 101 arac                                                                                  2 | cikis |   270s |   12 |    426s |    201s |    225s |      180s -> 1s
+  ...simulasyon saati 300 s, ag'da 101 arac  ...simulasyon saati 600 s, ag'da 99 arac  ...simulasyon saati 300 s, ag'da 101 arac                                                                                  3 | gelis |   420s |    6 |    201s |    164s |     37s |       27s -> 2s
+  ...simulasyon saati 300 s, ag'da 105 arac  ...simulasyon saati 600 s, ag'da 102 arac  ...simulasyon saati 300 s, ag'da 105 arac  ...simulasyon saati 600 s, ag'da 102 arac                                                                                  4 | cikis |   570s |    7 |    256s |     90s |    166s |      153s -> 8s
+  ...simulasyon saati 300 s, ag'da 102 arac  ...simulasyon saati 600 s, ag'da 97 arac  ...simulasyon saati 900 s, ag'da 111 arac  ...simulasyon saati 300 s, ag'da 102 arac  ...simulasyon saati 600 s, ag'da 97 arac                                                                                  5 | gelis |   720s |    9 |    180s |    139s |     41s |       33s -> 1s
+
+Sonuclar kalibrasyon\kal_y1.csv dosyasina kaydedildi (5 gecerli, 0 atlanan).
+----------------------------------------------------------------------------------
+
+ORTALAMA (5 deney)
+  Ambulans yolculuk, koridor kapali : 247.0 s
+  Ambulans yolculuk, koridor acik   : 150.4 s
+  Kazanc                            : 96.6 s (%39.1 daha hizli)
+  Ambulans bekleme                  : 80.2 s -> 2.6 s
+  Medyan kazanc                     : 41.0 s   (asiri uc degerlerden etkilenmez)
+  Koridorun ise yaradigi deney      : 5 / 5
+  Medyan sure kapali -> acik        : 201.0 s -> 158.0 s

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<rect width="900" height="480" fill="#ffffff"/>
+<text x="24" y="34" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600" fill="#191919">Ambulansın kırmızı ışıklarda/kuyrukta bekleme süresi</text>
+<text x="24" y="58" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#666666">30 deneyin ortalaması (çubuk) ve medyanı (◆) · bekleme = ambulansın hızı &lt; 0,1 m/s olduğu süre</text>
+<rect x="24" y="78" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="42" y="88" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#191919">Koridor kapalı</text>
+<rect x="174" y="78" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="192" y="88" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#191919">Koridor açık</text>
+<line x1="90" x2="870" y1="420.0" y2="420.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="82" y="424.0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="end">0</text>
+<line x1="90" x2="870" y1="359.0" y2="359.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="82" y="363.0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="end">20</text>
+<line x1="90" x2="870" y1="298.0" y2="298.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="82" y="302.0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="end">40</text>
+<line x1="90" x2="870" y1="237.0" y2="237.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="82" y="241.0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="end">60</text>
+<line x1="90" x2="870" y1="176.0" y2="176.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="82" y="180.0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="end">80</text>
+<line x1="90" x2="870" y1="115.0" y2="115.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="82" y="119.0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="end">100</text>
+<text transform="translate(44,267.5) rotate(-90)" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#666666" text-anchor="middle">Bekleme (sn)</text>
+<text x="285.0" y="448" font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#191919" text-anchor="middle">Normal saat (yoğunluk 1)</text>
+<path d="M197.0,420.0 V239.5 q0,-4 4,-4 H277.0 q4,0 4,4 V420.0 Z" fill="#f47230"/>
+<text x="239.0" y="227.5" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">60,5 sn</text>
+<path d="M239.0,295.1 l6,6 l-6,6 l-6,-6 Z" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+<path d="M289.0,420.0 V412.7 q0,-4 4,-4 H369.0 q4,0 4,4 V420.0 Z" fill="#257de0"/>
+<text x="331.0" y="400.7" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">3,7 sn</text>
+<path d="M331.0,410.9 l6,6 l-6,6 l-6,-6 Z" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+<text x="675.0" y="448" font-family="Segoe UI, system-ui, sans-serif" font-size="14" fill="#191919" text-anchor="middle">Yoğun saat (yoğunluk 1,5)</text>
+<path d="M587.0,420.0 V162.3 q0,-4 4,-4 H667.0 q4,0 4,4 V420.0 Z" fill="#f47230"/>
+<text x="629.0" y="150.3" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">85,8 sn</text>
+<path d="M629.0,195.9 l6,6 l-6,6 l-6,-6 Z" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+<path d="M679.0,420.0 V390.8 q0,-4 4,-4 H759.0 q4,0 4,4 V420.0 Z" fill="#257de0"/>
+<text x="721.0" y="378.8" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="middle">10,9 sn</text>
+<path d="M721.0,410.9 l6,6 l-6,6 l-6,-6 Z" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+</svg>
