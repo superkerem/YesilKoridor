@@ -50,7 +50,8 @@ $env:SUMO_HOME = "C:\Program Files (x86)\Eclipse\Sumo"
 ### 2. Modeli açmak
 
 ```bash
-sumo-gui -c model/osm_duzeltilmis.sumocfg
+cd simulasyon
+sumo-gui -c osm_duzeltilmis.sumocfg
 ```
 
 ### 3. Koridor deneyini çalıştırmak
