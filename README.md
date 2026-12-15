@@ -15,7 +15,7 @@ Ayrıntılar: [`raporlar/RAPOR_v2.md`](raporlar/RAPOR_v2.md), [`raporlar/RAPOR_v
 
 ## Mimari
 
-![Mimari şema](docs/mimari-sema.svg)
+![Mimari şema](mimari-sema.svg)
 
 ## Depo yapısı
 
